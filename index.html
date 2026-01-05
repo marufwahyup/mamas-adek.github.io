@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- AUDIO -->
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- TOGGLE -->
+    <button id="themeToggle" class="theme-toggle">🌙</button>
+    <button id="musicToggle" class="music-toggle">🔈</button>
+
+    <!-- OPENING SCREEN -->
+    <div id="opening" class="opening">
+        <div class="opening-content">
+            <h1>Undangan Pernikahan</h1>
+            <p>Ma'ruf Wahyu Purnomo & Dyah Ayu Ramadhani</p>
+            <button id="openBtn" class="open-btn">Buka Undangan</button>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main id="content" class="hidden">
+
+        <section class="hero fade">
+            <h2>Ma'ruf Wahyu Purnomo & Dyah Ayu Ramadhani</h2>
+
+            <p class="guest-name">
+                Kepada Yth.<br>
+                <strong id="guestName">Tamu Undangan</strong>
+            </p>
+
+            <p>Kami mengundang Anda ke pernikahan kami</p>
+        </section>
+        <section class="section fade" id="couple">
+            <h3>Calon Mempelai</h3>
+
+            <div class="couple-wrapper fade">
+
+                <!-- PRIA -->
+                <div class="couple-card fade">
+                    <img src="images/groom.jpeg" alt="Mempelai Pria">
+                    <h4>Ma'ruf Wahyu Purnomo</h4>
+                    <p>Putra dari<br>Bapak Drs. Purwaka & (Almh.) Ibu Dra. Sri Wahyuni</p>
+                </div>
+
+                <!-- WANITA -->
+                <div class="couple-card fade">
+                    <img src="images/bride.jpeg" alt="Mempelai Wanita">
+                    <h4>Dyah Ayu Ramadhani</h4>
+                    <p>Putri dari<br>(Alm.) Bapak Mulyadi & (Almh.) Ibu Munadliroh</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section fade" id="love-story">
+            <h3>Cerita Kami</h3>
+
+            <div class="timeline">
+
+                <div class="timeline-item fade">
+                    <div class="timeline-marker">
+                        <span class="timeline-dot"></span>
+                    </div>
+
+                    <div class="timeline-content fade">
+                        <span class="timeline-date">2026</span>
+                        <h4>Menuju Pernikahan</h4>
+                        <p>
+                            Bukan akhir, tapi awal perjalanan
+                            hidup kami bersama.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade">
+                    <div class="timeline-marker">
+                        <span class="timeline-dot"></span>
+                    </div>
+
+                    <div class="timeline-content fade">
+                        <span class="timeline-date">2026</span>
+                        <h4>Menuju Pernikahan</h4>
+                        <p>
+                            Bukan akhir, tapi awal perjalanan
+                            hidup kami bersama.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade">
+                    <div class="timeline-marker">
+                        <span class="timeline-dot"></span>
+                    </div>
+
+                    <div class="timeline-content fade">
+                        <span class="timeline-date">2026</span>
+                        <h4>Menuju Pernikahan</h4>
+                        <p>
+                            Bukan akhir, tapi awal perjalanan
+                            hidup kami bersama.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade">
+                    <div class="timeline-marker">
+                        <span class="timeline-dot"></span>
+                    </div>
+
+                    <div class="timeline-content fade">
+                        <span class="timeline-date">2026</span>
+                        <h4>Menuju Pernikahan</h4>
+                        <p>
+                            Bukan akhir, tapi awal perjalanan
+                            hidup kami bersama.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <section class="section fade" id="gallery">
+            <h3>Galeri Prewedding</h3>
+
+            <div class="gallery-grid">
+                <img src="images/prewedding1.jpeg" loading="lazy" alt="Prewedding 1" class="gallery-item">
+                <img src="images/prewedding2.jpeg" loading="lazy" alt="Prewedding 2" class="gallery-item">
+                <img src="images/prewedding1.jpeg" loading="lazy" alt="Prewedding 3" class="gallery-item">
+                <img src="images/prewedding2.jpeg" loading="lazy" alt="Prewedding 4" class="gallery-item">
+            </div>
+        </section>
+
+        <!-- LIGHTBOX -->
+        <div id="lightbox" class="lightbox">
+            <span class="close">&times;</span>
+            <img id="lightboxImg">
+        </div>
+
+        <section class="section fade">
+            <h3>Akad Nikah</h3>
+            <p>Selasa, 08 Desember 2026</p>
+            <p>Jombang, Jawa Timur</p>
+        </section>
+
+        <section class="section alt fade">
+            <h3>Resepsi</h3>
+            <p>13.00 WIB – Selesai</p>
+        </section>
+
+        <section class="section fade" id="countdown">
+            <h3>Menuju Akad Nikah</h3>
+            <div class="countdown-box">
+                <div><span id="days">00</span><small>Hari</small></div>
+                <div><span id="hours">00</span><small>Jam</small></div>
+                <div><span id="minutes">00</span><small>Menit</small></div>
+                <div><span id="seconds">00</span><small>Detik</small></div>
+            </div>
+        </section>
+        <section class="section alt fade">
+            <h3>Lokasi Akad Nikah</h3>
+
+            <p>Gedung / Rumah Mempelai</p>
+
+            <iframe src="https://www.google.com/maps?q=Jombang%20Jawa%20Timur&output=embed" width="100%" height="300"
+                style="border-radius:12px;border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+
+            <br><br>
+            <a href="https://www.google.com/maps?q=Jombang%20Jawa%20Timur" target="_blank" class="map-btn">
+                📍 Buka di Google Maps
+            </a>
+        </section>
+
+        <section class="section fade" id="gift">
+            <h3>Hadiah Pernikahan</h3>
+            <p>
+                Doa restu Anda merupakan karunia terindah bagi kami.
+                Namun apabila berkenan memberikan tanda kasih, dapat melalui:
+            </p>
+
+            <div class="gift-box">
+
+                <!-- REKENING -->
+                <div class="gift-card">
+                    <img src="https://www.bca.co.id/-/media/Feature/Header/Header-Logo/logo-bca.svg?v=1" alt="BCA">
+                    <p><strong>BCA</strong></p>
+                    <p id="rek1">1234567890</p>
+                    <p>a.n. Ma'ruf Wahyu Purnomo</p>
+                    <button onclick="copyRek('rek1')">Salin Nomor</button>
+                </div>
+
+                <!-- QRIS -->
+                <div class="gift-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/QRIS_Logo.svg" alt="QRIS">
+                    <p><strong>QRIS</strong></p>
+                    <p>Scan untuk pembayaran</p>
+                    <a href="qris.png" target="_blank" class="qris-btn">Lihat QR</a>
+                </div>
+
+            </div>
+        </section>
+
+        <footer class="footer fade">
+            <p>Terima kasih atas doa dan restu Anda 🤍</p>
+
+            <a id="waShare" class="wa-share" target="_blank">
+                📩 Bagikan Undangan
+            </a>
+        </footer>
+
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
